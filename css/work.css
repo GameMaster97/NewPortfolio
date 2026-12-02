@@ -62,25 +62,24 @@ h2 {
 .project-art {
   position: relative;
   display: grid;
-  min-height: 235px;
+  width: 100%;
+  align-self: center;
   overflow: hidden;
   place-items: center;
   background: var(--faint);
+  aspect-ratio: 16 / 9;
 }
 
 .project-art iframe {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
+  height: 100%;
   display: block;
   border-right: 2px solid var(--line);
 }
 
-.project-featured .project-art {
-  min-height: 325px;
-}
-
-.project-placeholder span {
+.project-art span {
   color: var(--accent);
   font: 500 11px var(--mono);
   letter-spacing: 2px;

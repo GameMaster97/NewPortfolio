@@ -216,13 +216,25 @@ h2 {
   white-space: nowrap;
 }
 
+.code-body > div {
+  display: flex;
+}
+
 .line-number {
   display: inline-block;
+  flex: 0 0 32px;
   width: 32px;
   padding-right: 12px;
   color: var(--faint);
   text-align: right;
   user-select: none;
+}
+
+.code-line {
+  flex: 1;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .code-purple {

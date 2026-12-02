@@ -33,6 +33,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="#showcase">Showcases</a>
           <a href="#work">Work</a>
           <a href="#skills">Skills</a>
           <a href="#about">About</a>
@@ -51,7 +52,7 @@
           <div class="hero-copy">
             <div class="availability"><span class="status-dot"></span> COMMISSIONS OPEN</div>
             <p class="eyebrow">ROBLOX DEVELOPER <span class="eyebrow-divider">/</span> LUAU SCRIPTER</p>
-            <h1>Making the<br>gameplay <span class="text-accent">feel right.</span></h1>
+            <h1>Built for <br>the <span class="text-accent">next generation.</span></h1>
             <p class="hero-description">
               Hey, I’m <strong>HidingStealth</strong> — a Roblox scripter who turns ambitious ideas into smooth, 
               satisfying player experiences.
@@ -75,45 +76,47 @@
             <div class="code-body" aria-hidden="true">
               <div>
                 <span class="line-number">01</span>
-                <span class="code-comment">--!strict</span>
+                <span class="code-line"><span class="code-comment">--!strict</span></span>
               </div>
               <div>
                 <span class="line-number">02</span>
-                <span class="code-purple">local</span> CombatService = {}
+                <span class="code-line"><span class="code-purple">local</span> CombatService = {}</span>
               </div>
               <div class="code-empty">
                 <span class="line-number">03</span>
+                <span class="code-line"></span>
               </div>
               <div>
                 <span class="line-number">04</span>
-                <span class="code-purple">function</span> CombatService:<span class="code-blue">dealDamage</span>(target: Humanoid, amount: number)
+                <span class="code-line"><span class="code-purple">function</span> CombatService:<span class="code-blue">dealDamage</span>(target: Humanoid, amount: number)</span>
               </div>
               <div>
                 <span class="line-number">05</span>
-                &nbsp;&nbsp;<span class="code-purple">if</span> target.Health <= 0 <span class="code-purple">then</span>
+                <span class="code-line">&nbsp;&nbsp;<span class="code-purple">if</span> target.Health <= 0 <span class="code-purple">then</span></span>
               </div>
               <div>
                 <span class="line-number">06</span>
-                &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span>
+                <span class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span></span>
               </div>
               <div>
                 <span class="line-number">07</span>
-                &nbsp;&nbsp;<span class="code-purple">end</span>
+                <span class="code-line">&nbsp;&nbsp;<span class="code-purple">end</span></span>
               </div>
               <div>
                 <span class="line-number">08</span>
-                &nbsp;&nbsp;target:<span class="code-blue">TakeDamage</span>(amount)
+                <span class="code-line">&nbsp;&nbsp;target:<span class="code-blue">TakeDamage</span>(amount)</span>
               </div>
               <div>
                 <span class="line-number">09</span>
-                <span class="code-purple">end</span>
+                <span class="code-line"><span class="code-purple">end</span></span>
               </div>
               <div class="code-empty">
                 <span class="line-number">10</span>
+                <span class="code-line"></span>
               </div>
               <div>
                 <span class="line-number">11</span>
-                <span class="code-purple">return</span> CombatService
+                <span class="code-line"><span class="code-purple">return</span> CombatService</span>
               </div>
             </div>
             <div class="code-footer"><span><span class="status-dot"></span> All systems operational</span></div>
@@ -121,19 +124,93 @@
         </div>
       </section>
 
+      <section class="showcase-section section-shell" id="showcase">
+        <div class="container showcase-layout">
+          <div class="showcase-copy">
+            <p class="eyebrow">FEATURED SHOWCASE</p>
+            <h2>Careful planning.<br><span class="text-accent">Collective impact.</span></h2>
+            <p class="showcase-description">A closer look at a system I’m proud of: a class-based mortar system that fires at the player's location using advanced Lerping math.</p>
+            <div class="showcase-points">
+              <div><span class="point-icon">01</span><p><strong>The challenge</strong><br>Creating a smooth parabolic trajectory system for the mortars.</p></div>
+              <div><span class="point-icon">02</span><p><strong>My approach</strong><br>Using the distance from a precalculated middle point to determine coordinates along specific alphas.</p></div>
+              <div><span class="point-icon">03</span><p><strong>The outcome</strong><br>Stronger knowledge of non-linear movement systems, lerping, and tweening.</p></div>
+            </div>
+          </div>
+          <div class="showcase-visual">
+            <iframe width="560" height="315"
+             src="https://www.youtube.com/embed/dgFwnyfeMyY?si=WlfCLQhwXDQMlp0h"
+             title="Featured Showcase (YouTube Video Player)" frameborder="0"
+             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="regular-showcases-section section-shell" id="regular-showcases">
+        <div class="container">
+          <div class="section-heading">
+            <div><p class="eyebrow">MORE BUILDS</p><h2>Works of <span class="text-accent">art.</span></h2></div>
+          </div>
+          <div class="regular-showcase-grid">
+            <article class="regular-showcase-card">
+              <div class="regular-showcase-visual">
+                <iframe
+                  src="https://www.youtube.com/embed/lcrezEJnBo0?si=2IpBIfqnfBKLe9pT"
+                  title="Perlin Noise Showcase (YouTube Video Player)" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="regular-showcase-info">
+                <h3>Basic Terrain Generation</h3>
+                <p>Simple Terrain Generation that utilizes Perlin noise to create a unique combination of terrain for every provided seed.</p>
+                <div class="tag-list"><span>Math</span><span>Randomness</span></div>
+              </div>
+            </article>
+            <article class="regular-showcase-card">
+              <div class="regular-showcase-visual">
+                <iframe
+                  src="https://www.youtube.com/embed/rW6V7ovMX10?si=n3CsCTxZQ8gPAU97" 
+                  title="Maze Solver Showcase (YouTube Video Player)" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="regular-showcase-info">
+                <h3>Maze Solving Algorithm</h3>
+                <p>Maze Solver that algorithmically finds the shortest route to the destination.</p>
+                <div class="tag-list"><span>Algorithms</span><span>Mazes</span><span>Arrays</span></div>
+              </div>
+            </article>
+            <article class="regular-showcase-card">
+              <div class="regular-showcase-visual">
+                <iframe
+                  src="https://www.youtube.com/embed/Sm5yV_gY8fM?si=9LyjIszOxWo4oDiz"
+                  title="Maze Solver Showcase (YouTube Video Player)" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="regular-showcase-info">
+                <h3><a href="https://www.roblox.com/games/105013659549124/Primitive-Logic">Full Logic Gate System (link)</a></h3>
+                <p>A complete small project where players experiment with logic gates, switches, and build.</p>
+                <div class="tag-list"><span>Game Design</span><span>Client-Server Communication</span><span>Building</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="work-section section-shell" id="work">
         <div class="container">
           <div class="section-heading">
-            <div><p class="eyebrow">A FEW THINGS I’VE MADE</p><h2>Selected <span class="text-accent">work.</span></h2></div>
+            <div><p class="eyebrow">GAMES I'VE WORKED ON</p><h2>Collective <span class="text-accent">successes.</span></h2></div>
             <a class="text-link" href="#contact">Have a project in mind? <span aria-hidden="true">↗</span></a>
           </div>
           <div class="project-grid">
             <article class="project-card project-featured">
-              <div class="project-art project-placeholder">
+              <div class="project-art">
                 <iframe width="560" height="315"
-             src="https://www.youtube.com/embed/kSrG5MUTSQE?si=QcjcmQ-dnN8_HeYC" 
-             title="Pizza Gaem Video (YouTube Video Player)" frameborder="0" 
-             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+             src="https://www.youtube.com/embed/kSrG5MUTSQE?si=QcjcmQ-dnN8_HeYC"
+             title="Pizza Gaem Video (YouTube Video Player)" frameborder="0"
+             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
               <div class="project-info">
@@ -143,8 +220,9 @@
                 <a class="project-link" target="_blank" href="https://www.roblox.com/games/136087620633519/pizza-gaem" aria-label="View pizza gaem">View project <span aria-hidden="true">↗</span></a>
               </div>
             </article>
+            <!--
             <article class="project-card">
-              <div class="project-art project-placeholder">
+              <div class="project-art">
                 <span>YOUR PROJECT HERE</span>
               </div>
               <div class="project-info">
@@ -155,7 +233,7 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-placeholder">
+              <div class="project-art">
                 <span>YOUR PROJECT HERE</span>
               </div>
               <div class="project-info">
@@ -165,29 +243,7 @@
                 <a class="project-link" href="#contact" aria-label="Ask me about {BLANK}">View project <span aria-hidden="true">↗</span></a>
               </div>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="showcase-section section-shell" id="showcase">
-        <div class="container showcase-layout">
-          <div class="showcase-copy">
-            <p class="eyebrow">FEATURED SHOWCASE</p>
-            <h2>Small details.<br><span class="text-accent">Big difference.</span></h2>
-            <p class="showcase-description">A closer look at a system I’m proud of: a class-based mortar system that fires at the player's location using advanced Lerping math.</p>
-            <div class="showcase-points">
-              <div><span class="point-icon">01</span><p><strong>The challenge</strong><br>Creating a smooth parabolic trajectory system for the mortars.</p></div>
-              <div><span class="point-icon">02</span><p><strong>My approach</strong><br>Using the distance from a precalculated middle point to determine coordinates along specific alphas.</p></div>
-              <div><span class="point-icon">03</span><p><strong>The outcome</strong><br>Stronger knowledge of non-linear movement systems, lerping, and tweening.</p></div>
-            </div>
-            <a class="button button-outline" href="#contact">Ask me about this build <span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="showcase-visual">
-            <iframe width="560" height="315"
-             src="https://www.youtube.com/embed/dgFwnyfeMyY?si=WlfCLQhwXDQMlp0h" 
-             title="Featured Showcase (YouTube Video Player)" frameborder="0" 
-             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            -->
           </div>
         </div>
       </section>
@@ -195,7 +251,7 @@
       <section class="skills-section section-shell" id="skills">
         <div class="container">
           <div class="section-heading">
-            <div><p class="eyebrow">WHAT I BRING TO THE TEAM</p><h2>Tools of the <span class="text-accent">trade.</span></h2></div>
+            <div><p class="eyebrow">THE VALUE I BRING</p><h2>Skills of a <span class="text-accent">dev.</span></h2></div>
             <p class="heading-note">A growing toolkit, put to work on real player experiences.</p>
           </div>
           <div class="skills-checklist" aria-label="Skills checklist">
@@ -224,15 +280,15 @@
           </div>
           <div class="about-copy">
             <p class="eyebrow">A LITTLE ABOUT ME</p>
-            <h2>Curious by nature.<br><span class="text-accent">Developer by choice.</span></h2>
+            <h2>Built to explore.<br><span class="text-accent">Made to code.</span></h2>
             <p class="about-lead">
-              I’m a Roblox developer who loves figuring out what makes a game feel fun — then bringing that feeling to life with code.
+              Code should be easy to handoff towards the next person- and I take that seriously. A file with warnings or messy code isn't deployable, it's awaiting a fix.
             </p>
             <p class="about-body">
               Growing up on Roblox, I always wanted to make my own games. 
-              At first, I was your run-of-the-mill free model user, barely able to call my work my own.
-              Since then, I've changed a lot, but my passion stayed.
-              I'm ready to build something great, one step at a time.
+              The idea of owning something that other people could enjoy sparked a passion that school never could.
+              When I first gained access to a computer, I immediately got to work, nearly downloading a couple viruses along the way.
+              There's always something to learn, and with every project I build, I come out stronger than before.
             </p>
             <div class="about-facts">
               <div><strong>5 Years</strong><span>Scripting Experience</span></div>

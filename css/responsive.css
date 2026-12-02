@@ -36,15 +36,13 @@
     padding: 22px;
   }
 
-  .project-featured .project-art {
-    min-height: 290px;
-  }
-
   .showcase-layout {
     gap: 40px;
   }
 
-
+  .regular-showcase-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -131,7 +129,6 @@
 
   .code-window {
     width: calc(100% - 10px);
-    max-width: 520px;
     justify-self: start;
     transform: none;
   }
@@ -172,16 +169,8 @@
     grid-column: auto;
   }
 
-  .project-featured .project-art {
-    min-height: 235px;
-  }
-
   .project-featured .project-info {
     padding: 22px 20px;
-  }
-
-  .project-art {
-    min-height: 220px;
   }
 
   .showcase-section {
@@ -193,7 +182,14 @@
     gap: 35px;
   }
 
+  .regular-showcases-section {
+    padding: 72px 0;
+  }
 
+  .regular-showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
 
   .heading-note {
     max-width: 320px;
@@ -304,6 +300,10 @@
   .hero-meta > span + span {
     padding: 0;
     border: 0;
+  }
+
+  .hero h1, .hero-description {
+    max-width: 75%;
   }
 
   .project-title-line {
